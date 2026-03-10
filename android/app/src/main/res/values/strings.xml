@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">RidePilot</string>
+    <string name="title_activity_main">RidePilot</string>
+    <string name="package_name">com.ridepilot.app</string>
+    <string name="custom_url_scheme">com.ridepilot.app</string>
+</resources>
